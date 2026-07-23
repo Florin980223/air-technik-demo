@@ -1,0 +1,33 @@
+# Python
+__pycache__/
+*.py[cod]
+backend/.venv/
+backend/.env
+.pytest_cache/
+.coverage
+htmlcov/
+
+# Node / React
+frontend/node_modules/
+frontend/dist/
+frontend/.env
+frontend/.env.local
+
+# Environment files and secrets
+.env
+.env.*
+!.env.example
+
+# Local databases
+*.db
+*.sqlite
+*.sqlite3
+
+# IDE and operating system
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
